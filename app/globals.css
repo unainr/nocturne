@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg: #050505;
+  --bg-elevated: #0a0a0c;
+  --bg-subtle: rgba(255, 255, 255, 0.035);
+  --fg: #f4f2ee;
+  --fg-secondary: #c8c3ba;
+  --fg-muted: #9a968e;
+  --fg-subtle: #7d7972;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.24);
+  --accent-warm: #c9a46b;
+  --cta-bg: #f4f2ee;
+  --cta-fg: #050505;
+  --cta-hover: #ffffff;
+  --placeholder: #625e57;
+  --error-text: #e57373;
+
+  --rail-wash: radial-gradient(65% 55% at 50% 42%, rgba(255, 250, 242, 0.06), rgba(5, 5, 5, 0) 72%);
+  --rail-bar: linear-gradient(to bottom, #6e6f73 0%, #d9d6d0 18%, #77787c 42%, #2f3033 78%, #151517 100%);
+  --rail-bar-shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+  --rail-under-shadow: rgba(0, 0, 0, 0.8);
+  --rail-mount: linear-gradient(to right, #1d1d20, #3a3b3e 50%, #141416);
+  --rail-mount-border: rgba(255, 255, 255, 0.16);
+  --rail-screw: rgba(255, 255, 255, 0.35);
+  --garment-shadow-opacity: 0.72;
+  --garment-shade-strength: 0.82;
+  --garment-cord: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.42));
+  --modal-backdrop: rgba(5, 5, 5, 0.95);
+  --plate-bg: #0a0a0c;
+
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --bg: #f4f2ee;
+  --bg-elevated: #faf9f6;
+  --bg-subtle: rgba(15, 14, 13, 0.04);
+  --fg: #0f0e0d;
+  --fg-secondary: #34312d;
+  --fg-muted: #56514b;
+  --fg-subtle: #6e6961;
+  --border: rgba(15, 14, 13, 0.12);
+  --border-strong: rgba(15, 14, 13, 0.28);
+  --accent-warm: #8b6429;
+  --cta-bg: #0f0e0d;
+  --cta-fg: #f4f2ee;
+  --cta-hover: #292724;
+  --placeholder: #8a847b;
+  --error-text: #a93232;
+
+  --rail-wash: radial-gradient(65% 55% at 50% 42%, rgba(255, 255, 255, 0.78), rgba(244, 242, 238, 0) 72%);
+  --rail-bar: linear-gradient(to bottom, #9b9993 0%, #ebe8e2 20%, #aba8a1 46%, #6e6b65 82%, #474440 100%);
+  --rail-bar-shadow: 0 1px 2px rgba(15, 14, 13, 0.12);
+  --rail-under-shadow: rgba(15, 14, 13, 0.18);
+  --rail-mount: linear-gradient(to right, #3a3835, #696660 50%, #2e2c29);
+  --rail-mount-border: rgba(15, 14, 13, 0.22);
+  --rail-screw: rgba(255, 255, 255, 0.55);
+  --garment-shadow-opacity: 0.2;
+  --garment-shade-strength: 0.26;
+  --garment-cord: linear-gradient(to bottom, transparent, rgba(15, 14, 13, 0.2), rgba(15, 14, 13, 0.4));
+  --modal-backdrop: rgba(244, 242, 238, 0.96);
+  --plate-bg: #e7e3dc;
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted-foreground: var(--fg-muted);
+  --color-card: var(--bg-elevated);
+  --color-card-foreground: var(--fg);
+  --color-border: var(--border);
+  --color-ring: var(--accent-warm);
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

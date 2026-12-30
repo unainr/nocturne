@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne — Chiaroscuro Motion Study",
+  "description": "Interactive scroll-driven monochrome cinematography study powered by GSAP ScrollTrigger with zero-lag frame scrubbing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
